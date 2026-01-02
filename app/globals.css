@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-purple text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-gradient-card backdrop-blur-sm border border-white/10 rounded-2xl shadow-glow-purple;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-button text-white font-semibold py-3 px-6 rounded-xl shadow-glow-pink hover:brightness-110 transition-all duration-200 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface-purple text-text-secondary font-semibold py-3 px-6 rounded-xl border border-vivid-violet/30 hover:border-vivid-violet/60 transition-all duration-200;
+  }
+  
+  .input-field {
+    @apply bg-surface-purple border border-vivid-violet/30 rounded-xl px-4 py-3 text-white placeholder-text-secondary/50 focus:outline-none focus:border-vivid-pink focus:ring-2 focus:ring-vivid-pink/30 transition-all;
+  }
+  
+  .nav-link {
+    @apply flex flex-col items-center gap-1 text-text-secondary hover:text-vivid-pink transition-colors;
+  }
+  
+  .nav-link.active {
+    @apply text-vivid-pink;
+  }
+}
